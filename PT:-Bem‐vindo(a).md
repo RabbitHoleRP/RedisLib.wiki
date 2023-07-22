@@ -5,7 +5,7 @@ Bem-vindo a documentação oficial do [RedisLib](https://github.com/RabbitHoleRP
 ## Começando
 
 Uma vez o RedisLib adicionado como dependência de projeto:
-- 
+
 - b
 - c
 
